@@ -56,7 +56,3 @@ How big was the Ebola outbreak, where did it happen, how deadly was it, and when
 ## Team
 Saychiise: Data sourcing, data cleaning and initial analysis. Built the first version of the charts and the notebook's red visual theme.
 Shanliah Snow Basas: Refinement and interactive visualization. Polished the notebook's design and turned the charts into interactive Plotly visuals. 
-## 👥 Team
-
-- **Saychiise**: PASTE_YOUR_ROLE_HERE
-- **PASTE_PARTNER_NAME_HERE**: PASTE_THEIR_ROLE_HERE
